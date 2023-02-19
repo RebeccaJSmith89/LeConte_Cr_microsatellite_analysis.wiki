@@ -1,15 +1,22 @@
-# Schedule your simulations on  a super computer
-## From command line, run your R scripts
+# Run your jobs on Super computer
+## Schedule jobs on super computer
+go to this google calendar and schedule jobs: # of cores and estimate of time
 
-First connect to UTK vpn with pulse secure
+## Log in
 
-Then log onto sphinx or centaur (also make sure you have scheduled your jobs)
+* Connect to UTK vpn with pulse secure
 
-Now you will need to secure copy the folder from your personal computer, into your sphinx/centaur home directory
+* Log onto sphinx or centaur (also make sure you have scheduled your jobs)
 
-```
+* Now you will need to secure copy the folder from your personal computer, into your sphinx/centaur home directory
+* I used filezilla GUI instead of on command line. 
 
+* Now all R scripts are in a directory on sphinx, so boot up R
 
+## Running R from command line, in Sphinx
+**Boot up R code** 
+
+**Run scripts**
 
 
 Use this command to run your R files.
