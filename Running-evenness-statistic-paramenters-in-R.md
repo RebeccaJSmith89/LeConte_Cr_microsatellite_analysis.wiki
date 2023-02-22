@@ -14,9 +14,20 @@ go to this google calendar and schedule jobs: # of cores and estimate of time
 * Now all R scripts are in a directory on sphinx, so boot up R
 
 ## Running R from command line, in Sphinx
-**Boot up R code** 
 
-**Run scripts**
+```
+screen -S NAME THE SCREEN # creates screen
+Ctrl + a, Ctrl +d # VERY IMPORTANT; THIS TEMPORARILY DETACHES, SO THAT YOU CAN RE ATTACH
+screen -r NAME # reattach screen
+```
+Then you will need to activate the R environmnent and run this R script 
+```
+conda activate Renv
+
+Rscript /pickett_shared/projects/brooktrout/LC_Msats/R_scripts/LH_sims_100_23yrs_batch1_test_sphinx.R # change the name of output file
+
+```
+
 
 
 Use this command to run your R files.
