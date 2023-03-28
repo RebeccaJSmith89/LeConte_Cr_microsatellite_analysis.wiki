@@ -143,3 +143,4 @@ test <- mclapply(X=1:reps, FUN =All_sims_func, mc.cores =  25)
 ```
 
 make sure to save the updated HIest package and load in the correct one for running simulations with only 2 sources. 
+make sure to change the years, sample size, and object names to fit the restoration site you are simulating
