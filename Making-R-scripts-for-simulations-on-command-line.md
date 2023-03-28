@@ -1,0 +1,1 @@
+# Here I'll run through how I prepare my R scripts to run on the command line (either locally or on super computer)
