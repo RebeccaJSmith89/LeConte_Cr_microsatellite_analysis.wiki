@@ -2,9 +2,9 @@
 
 ## Get age-structure abundance data. 
 For LC samples, we estimated the age-structure in the model. For Mannis Br and Winding stair, we have Lengths and widths. 
-50 mm or less = YOY
-50mm - 90 mm = juvenile; 1-2 year; split this number in half and assign to age 1 and age 2
-90mm or more = adult; age 3 
+100 mm or less = YOY
+101m - 170mm = juvenile; 1-2 year; split this number in half and assign to age 1 and age 2
+171mm or more = adult; age 3 
 
 ## R scripts
 
