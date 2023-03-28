@@ -1,0 +1,1 @@
+# Prepping Msat genotypes to Structure formatt
