@@ -12,7 +12,7 @@ First I need to the source pop AF and the 3way function sourced in. Below is my 
 
 ```
 setwd("/pickett_shared/projects/brooktrout/LC_Msats/R_scripts")
-library(parallel)
+library(parallel) # this tells the super computer to use all the cores I tell it to, without waiting for one simulation to finish. It makes these simulations faster
 ## Simulations of LH model to compare observed and expected ancestry proprotions
 
 #23 years post stocking
@@ -142,4 +142,4 @@ test <- mclapply(X=1:reps, FUN =All_sims_func, mc.cores =  25)
 #write.table(test, file="../Outputs/LHsim100_23_test2_out.txt", append=TRUE)
 ```
 
-
+make sure to save the updated HIest package and load in the correct one for running simulations with only 2 sources. 
